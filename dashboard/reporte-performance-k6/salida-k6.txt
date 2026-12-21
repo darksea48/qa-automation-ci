@@ -474,13 +474,13 @@ default   [ 100% ] 002/100 VUs  2m30.0s/2m30.0s
  Iteraciones completadas   : 5714
 --------------------------------------------------------------------------------
  LATENCIA
-   Mínima                  : 0.18 ms
-   Promedio                : 0.36 ms
-   Mediana p(50)           : 0.29 ms
-   p(90)                   : 0.57 ms
-   p(95)                   : 0.69 ms   [umbral: < 200 ms]
-   p(99)                   : 1.16 ms   [umbral: < 500 ms]
-   Máxima                  : 6.17 ms
+   Mínima                  : 0.11 ms
+   Promedio                : 0.33 ms
+   Mediana p(50)           : 0.26 ms
+   p(90)                   : 0.55 ms
+   p(95)                   : 0.70 ms   [umbral: < 200 ms]
+   p(99)                   : 1.14 ms   [umbral: < 500 ms]
+   Máxima                  : 4.35 ms
 --------------------------------------------------------------------------------
  DISTRIBUCION DE RESPUESTAS
    Logins exitosos (200)   : 5714
